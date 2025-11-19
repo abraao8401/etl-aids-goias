@@ -1,0 +1,18 @@
+[project]
+name = "etl-aids-goias"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Abraao Santiago Moreira",email = "santiagoabraao17@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark (>=4.0.1,<5.0.0)",
+    "beautifulsoup4 (>=4.14.2,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
